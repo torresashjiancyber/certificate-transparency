@@ -6,29 +6,29 @@ vars = {
      "ssl_impl":         "openssl",
 
      # SSL implementation alternatives:
-     "openssl": 				 "https://github.com/openssl/openssl.git@OpenSSL_1_0_2d",
+     "openssl": 				 "https://github.com/openssl/openssl.git@openssl-3.0.15",
      "boringssl":        "https://boringssl.googlesource.com/boringssl.git@2883"
 }
 
 deps = {
-     "openssl": 				 "https://github.com/openssl/openssl.git@OpenSSL_1_0_2d",
+     "openssl": 				 "https://github.com/openssl/openssl.git@openssl-3.0.15",
      "gflags":  	 			 "https://github.com/gflags/gflags.git@v2.1.2",
      "glog":             "https://github.com/benlaurie/glog.git@0.3.4-fix",
      "googlemock": 			 "https://github.com/google/googlemock.git@release-1.7.0",
      "googlemock/gtest": "https://github.com/google/googletest.git@release-1.7.0",
-     "json-c": 					 "https://github.com/AlCutter/json-c.git@json-c-0.12-20140410-fix",
-     "ldns":             "https://github.com/benlaurie/ldns.git@1.6.17-fix",
+     "json-c": 					 "https://github.com/json-c/json-c.git@json-c-0.17-20230812",
+     "ldns":             "https://github.com/NLnetLabs/ldns.git@release-1.8.3",
      "leveldb": 				 "https://github.com/google/leveldb.git@v1.18",
-     "libevent": 				 "https://github.com/libevent/libevent.git@release-2.0.22-stable",
+     "libevent": 				 "https://github.com/libevent/libevent.git@release-2.1.12-stable",
      "libevhtp": 				 "https://github.com/RJPercival/libevhtp.git@a89d9b3f9fdf2ebef41893b3d5e4466f4b0ecfda",
      "certificate-transparency/third_party/objecthash":
                          "https://github.com/benlaurie/objecthash.git@798f66bd8c5313da226aa7a60c114147910a7407",
-     "protobuf":         "https://github.com/google/protobuf.git@v2.6.1",
+     "protobuf":         "https://github.com/protocolbuffers/protobuf.git@v3.21.12",
      "protobuf/gtest":   "https://github.com/google/googletest.git@release-1.7.0",
      "libsnappy":        "https://github.com/google/snappy.git@1.1.3",
      # Randomly chosen github mirror
      "sqlite3-export": 	 "http://repo.or.cz/sqlite-export.git",
-     "sqlite3": 				 "http://repo.or.cz/sqlite.git@version-3.8.10.1",
+     "sqlite3": 				 "http://repo.or.cz/sqlite.git@version-3.45.3",
 		 "tcmalloc":				 "https://github.com/gperftools/gperftools.git@gperftools-2.4"
 }
 
@@ -37,15 +37,15 @@ deps_overrides = {
   "freebsd10": {
      "googlemock": 			 "https://github.com/AlCutter/googlemock-fbsd.git@1.7.0",
      "googlemock/gtest": "https://github.com/AlCutter/googletest-fbsd.git@1.7.0",
-     "protobuf":         "https://github.com/benlaurie/protobuf.git@2.6.1-fix",
+     "protobuf":         "https://github.com/protocolbuffers/protobuf.git@v3.21.12",
      "protobuf/gtest":   "https://github.com/AlCutter/googletest-fbsd.git@1.7.0",
-     "libunwind":        "git://git.sv.gnu.org/libunwind.git@v1.1",
+     "libunwind":        "https://github.com/libunwind/libunwind.git@v1.6.2",
   },
   "linux2": {
-     "libunwind":        "git://git.sv.gnu.org/libunwind.git@v1.1",
+     "libunwind":        "https://github.com/libunwind/libunwind.git@v1.6.2",
   },
   "darwin": {
-     "ldns": "https://github.com/benlaurie/ldns.git@1.6.17-fix",
+     "ldns": "https://github.com/NLnetLabs/ldns.git@release-1.8.3",
   }
 }
 
