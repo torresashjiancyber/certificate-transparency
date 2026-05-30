@@ -212,8 +212,7 @@ void DoneGetEntries(UrlFetcher::Response* resp,
         // nothing to do
         break;
       default:
-        LOG(FATAL) << "Don't understand entry type: "
-                   << log_entry.leaf.timestamped_entry().entry_type();
+        return done(AsyncLogClient::BAD_RESPONSE);
     }
 
     new_entries.emplace_back(move(log_entry));

@@ -145,7 +145,9 @@ DeserializeResult DeserializeV1SCTMerkleTreeLeaf(TLSDeserializer* des,
     return DeserializeResult::INPUT_TOO_SHORT;
   }
 
-  CHECK(LogEntryType_IsValid(entry_type));
+  if (!LogEntryType_IsValid(entry_type)) {
+    return DeserializeResult::UNKNOWN_LOGENTRY_TYPE;
+  }
   entry->set_entry_type(static_cast<ct::LogEntryType>(entry_type));
 
   switch (entry_type) {
