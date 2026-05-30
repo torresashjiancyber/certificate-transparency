@@ -27,8 +27,8 @@ deps = {
      "protobuf/gtest":   "https://github.com/google/googletest.git@release-1.7.0",
      "libsnappy":        "https://github.com/google/snappy.git@1.1.3",
      # Randomly chosen github mirror
-     "sqlite3-export": 	 "http://repo.or.cz/sqlite-export.git",
-     "sqlite3": 				 "http://repo.or.cz/sqlite.git@version-3.8.10.1",
+     "sqlite3-export": 	 "https://github.com/sqlite/sqlite.git",
+     "sqlite3": 				 "https://github.com/sqlite/sqlite.git@version-3.8.10.1",
 		 "tcmalloc":				 "https://github.com/gperftools/gperftools.git@gperftools-2.4"
 }
 
@@ -39,10 +39,10 @@ deps_overrides = {
      "googlemock/gtest": "https://github.com/AlCutter/googletest-fbsd.git@1.7.0",
      "protobuf":         "https://github.com/benlaurie/protobuf.git@2.6.1-fix",
      "protobuf/gtest":   "https://github.com/AlCutter/googletest-fbsd.git@1.7.0",
-     "libunwind":        "git://git.sv.gnu.org/libunwind.git@v1.1",
+     "libunwind":        "https://git.savannah.gnu.org/git/libunwind.git@v1.1",
   },
   "linux2": {
-     "libunwind":        "git://git.sv.gnu.org/libunwind.git@v1.1",
+     "libunwind":        "https://git.savannah.gnu.org/git/libunwind.git@v1.1",
   },
   "darwin": {
      "ldns": "https://github.com/benlaurie/ldns.git@1.6.17-fix",
